@@ -116,6 +116,6 @@ Electric vehicle adoption is growing fast, but raw registration data is hard to 
 
 **Arman Shikalgar**
 Python Developer & Data Analyst
-🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) · 💻 [GitHub](https://github.com/your-username)
+🔗 [LinkedIn](https://www.linkedin.com/in/arman88) · 💻 [GitHub](https://github.com/Arman1263)
 
 ⭐ If you found this useful, consider starring the repo!
