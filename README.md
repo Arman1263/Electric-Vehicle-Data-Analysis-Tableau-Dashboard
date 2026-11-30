@@ -2,7 +2,7 @@
  
 An interactive Tableau dashboard analysing **150,413 electric vehicle registrations** (Washington State DOL data) to uncover adoption trends, market share by manufacturer, battery-range patterns, and Clean Alternative Fuel Vehicle (CAFV) eligibility.
  
-![Dashboard Preview](Dashboard_Image.png)
+![Dashboard Preview](Electric-Vehicle-Data-Analysis-Tableau.png)
  
 ---
  
